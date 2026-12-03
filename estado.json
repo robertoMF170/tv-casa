@@ -1,5 +1,5 @@
 {
- "validado_em": "2026-12-02T04:10:31+01:00",
+ "validado_em": "2026-12-03T08:55:19+01:00",
  "validado_de": "GitHub Actions (fora de PT)",
  "total": 10,
  "ok": [
@@ -7,6 +7,7 @@
   "TVI",
   "RTP 3",
   "CNN Portugal",
+  "RTP Memória",
   "RTP Açores",
   "RTP Madeira"
  ],
@@ -15,7 +16,6 @@
   "SIC Notícias"
  ],
  "mortos": [
-  "RTP 2",
-  "RTP Memória"
+  "RTP 2"
  ]
 }
