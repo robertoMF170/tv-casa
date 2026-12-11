@@ -1,5 +1,5 @@
 {
- "validado_em": "2026-12-11T00:12:59+01:00",
+ "validado_em": "2026-12-12T00:46:27+01:00",
  "validado_de": "GitHub Actions (fora de PT)",
  "total": 10,
  "ok": [
@@ -7,7 +7,6 @@
   "TVI",
   "RTP 3",
   "CNN Portugal",
-  "RTP Açores",
   "RTP Madeira"
  ],
  "geo_bloqueados_vivos_em_pt": [
@@ -16,6 +15,7 @@
  ],
  "mortos": [
   "RTP 2",
-  "RTP Memória"
+  "RTP Memória",
+  "RTP Açores"
  ]
 }
